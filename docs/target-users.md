@@ -1,4 +1,4 @@
-# Target Users — AI Vendor Co-Pilot (Stealth-Safe)
+# Target Users — AI Vendor Co-Pilot 
 
 **Primary Audience for Product Design:**  
 1. **Procurement / supply chain / Vendor Management Teams (Non-Technical)**  
