@@ -1,4 +1,4 @@
-# AI System Design — AI Vendor Co-Pilot (Stealth-Safe)
+# AI System Design — AI Vendor Co-Pilot 
 
 **Objective**  
 Outline high-level system considerations for an AI-assisted vendor management platform without disclosing proprietary implementation details.
