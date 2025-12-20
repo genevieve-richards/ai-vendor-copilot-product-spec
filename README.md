@@ -1,5 +1,5 @@
 # AI Vendor Co-Pilot — Product Thinking Repository
-**Status:** Early-stage product exploration (stealth / pre-MVP)
+**Status:** Early-stage product exploration 
 
 **Overview**  
 This repository documents structured product thinking, trade-offs, and decision rationale for an AI-assisted vendor management system. The focus is on exploring how AI can responsibly support procurement, supply chain and vendor management teams, without replacing human judgment.
