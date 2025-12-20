@@ -1,7 +1,7 @@
 # Decision 001 — Why AI Here
 
 **Date:** 20 December 2025  
-**Decision Owner:** Genevieve Rsurname  
+**Decision Owner:** Genevieve Richards
 
 **Context / Problem**  
 Procurement / supply chain /vendor management involve large volumes of data, repetitive evaluation tasks, and increasing compliance requirements. Human teams face challenges in identifying patterns, assessing risk, and making informed decisions efficiently.
