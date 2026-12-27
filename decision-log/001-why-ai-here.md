@@ -15,4 +15,4 @@ Incorporate AI to augment human decision-making rather than replace it.
 
 
 **Next Steps / Implications**  
-- Future decision logs will capture additional trade-offs (e.g., build vs. buy, human-in-the-loop design).
+- Future decision logs will capture additional trade-offs and why.
