@@ -1,16 +1,16 @@
-# Success Metrics — AI Vendor Co-Pilot 
+# Success Metrics - AI Supplier Co-Pilot 
 
 **Objective**  
-Define measurable indicators for evaluating the effectiveness of AI-assisted vendor management without revealing proprietary methods.
+Define measurable indicators for evaluating the effectiveness of AI-assisted supplier management.
 
 **High-Level Metrics**
 
 1. **Human-in-the-Loop Adoption**  
-   - Percentage of recommendations used by procurement / supply chain / vendor management teams  
+   - Percentage of recommendations used by procurement / supply chain / supplier management teams  
    - Measures if AI is augmenting, not replacing, human decisions
 
 2. **Efficiency Gains**  
-   - Time saved on vendor evaluation or risk monitoring  
+   - Time saved on supplier evaluation or risk monitoring  
    - Maintains privacy by tracking relative effort, not specific data
 
 3. **Decision Quality Awareness**  
@@ -20,6 +20,3 @@ Define measurable indicators for evaluating the effectiveness of AI-assisted ven
 4. **Compliance and Ethical Guardrails**  
    - Audit compliance with organization rules  
    - Tracks alignment with responsible AI practices
-
-**Note**  
-These metrics are intentionally high-level to avoid exposing proprietary scoring, vendor-specific logic, or implementation details.

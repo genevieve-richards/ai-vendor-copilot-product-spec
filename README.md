@@ -1,8 +1,8 @@
-# AI Vendor Co-Pilot — Product Thinking Repository
+# AI Supplier Co-Pilot - Product Thinking Repository
 **Status:** Early-stage product exploration 
 
 **Overview**  
-This repository documents structured product thinking, trade-offs, and decision rationale for an AI-assisted vendor management system. The focus is on exploring how AI can responsibly support procurement, supply chain and vendor management teams, without replacing human judgment.
+This repository documents structured product thinking, trade-offs, and decision rationale for an AI-assisted supplier management system. The focus is on exploring how AI can responsibly support procurement, supply chain and supplier management teams, without replacing human judgment.
 
 The content is intended to demonstrate:
 - **Problem framing and user-centered analysis**  
@@ -18,4 +18,7 @@ The content is intended to demonstrate:
 - A decision log capturing key trade-offs and reasoning
 
 **Purpose**
-This repository is a portfolio of structured product management thinking. It is intended to show evidence of senior-level reasoning, decision-making, and responsible AI strategy, rather than implementation specifics.
+This repository is a portfolio of structured product management thinking, covering reasoning, decision-making and responsible AI strategy.
+
+**Licence**  
+The content of this repository is licensed under [CC BY 4.0](LICENSE). You can share and adapt it with credit to Genevieve Richards.
