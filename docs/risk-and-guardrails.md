@@ -1,7 +1,7 @@
-# Risk & Guardrails — AI Vendor Co-Pilot 
+# Risk & Guardrails - AI Supplier Co-Pilot 
 
 **Objective**  
-Highlight high-level risks and protective measures for an AI-assisted vendor management system, without revealing proprietary processes.
+Highlight high-level risks and protective measures for an AI-assisted supplier management system.
 
 **Key Risk Areas**
 
@@ -14,7 +14,7 @@ Highlight high-level risks and protective measures for an AI-assisted vendor man
    - Mitigation: monitor patterns at a conceptual level, validate outputs against fair evaluation principles.
 
 3. **Data Privacy & Security**  
-   - Risk of exposing sensitive vendor or company information.  
+   - Risk of exposing sensitive supplier or company information.  
    - Mitigation: anonymized inputs and outputs; adherence to organizational and regulatory policies.
 
 4. **Compliance & Auditability**  
@@ -32,6 +32,3 @@ Highlight high-level risks and protective measures for an AI-assisted vendor man
 - Protect sensitive data and comply with all relevant regulations  
 - Document decisions and trade-offs for auditability  
 - Monitor high-level outcomes for fairness, safety, and effectiveness
-
-**Note**  
-This doc is intentionally abstract to protect competitive advantages while demonstrating responsible product and AI leadership.

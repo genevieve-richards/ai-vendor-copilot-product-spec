@@ -1,7 +1,7 @@
-# Target Users — AI Vendor Co-Pilot 
+# Target Users - AI Supplier Co-Pilot 
 
 **Primary Audience for Product Design:**  
-1. **Procurement / supply chain / Vendor Management Teams (Non-Technical)**  
+1. **Procurement / supply chain / Supplier Management Teams (Non-Technical)**  
    - Needs: actionable insights, risk awareness, and efficiency without replacing their expertise  
    - Framed for tech: informs what engineers and AI designers need to support
 
@@ -16,5 +16,5 @@
 **Key User Needs (framed for tech collaboration)**  
 - Augment human decision-making with AI-generated insights  
 - Maintain transparency, trust, and auditability  
-- Support efficient vendor evaluation and risk monitoring  
+- Support efficient supplier evaluation and risk monitoring  
 - Respect organizational compliance and ethical guardrails

@@ -1,10 +1,10 @@
-# Problem Statement — AI-Assisted Vendor Management
+# Problem Statement - AI-Assisted Supplier Management
 
 **Context**  
-Procurement, supply chain and vendor management teams face increasing complexity in evaluating vendors, monitoring compliance, and making data-driven decisions. Organizations seek ways to reduce manual effort while maintaining accountability and transparency.
+Procurement, supply chain and supplier management teams face increasing complexity in evaluating suppliers, monitoring compliance, and making data-driven decisions. Organizations seek ways to reduce manual effort while maintaining accountability and transparency.
 
 **High-Level Problem**  
-How might AI responsibly support vendor assessment, negotiation guidance, and risk monitoring without replacing human judgment or exposing sensitive data?
+How might AI responsibly support supplier assessment, negotiation guidance, and risk monitoring without replacing human judgment or exposing sensitive data?
 
 **Scope**  
 - Focus on augmenting human decision-making  
@@ -12,5 +12,5 @@ How might AI responsibly support vendor assessment, negotiation guidance, and ri
 - Maintain ethical and audit-compliant AI practices
 
 **Non-Goals**  
-- This repository does not include implementation code, proprietary models, or sensitive vendor data  
+- This repository does not use real supplier or company data  
 - It does not automate procurement decisions or replace domain expertise
